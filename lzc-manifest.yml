@@ -22,8 +22,8 @@ application:
 services:
   postiz:
     # 镜像模式：官方 ghcr 镜像走公共加速；由 Action 的 mirror 交付模式管理
-    # upstream: ghcr.io/gitroomhq/postiz-app:latest@sha256:2ddef321724f303f679f8610e4b09dd0fd77fbd5f4e5a77f012a36f9f8d43395
-    image: ghcr.1ms.run/gitroomhq/postiz-app:latest@sha256:2ddef321724f303f679f8610e4b09dd0fd77fbd5f4e5a77f012a36f9f8d43395
+    # upstream: ghcr.io/gitroomhq/postiz-app:latest@sha256:f630bbb79150dff090b5d5846c91cbfc5cd4e88ded2fb5b28c257ce05dd8d30f
+    image: ghcr.1ms.run/gitroomhq/postiz-app:latest@sha256:f630bbb79150dff090b5d5846c91cbfc5cd4e88ded2fb5b28c257ce05dd8d30f
     environment:
       # 对外地址：用懒猫应用域名，运行时自动注入
       MAIN_URL: 'https://{{ .S.AppDomain }}'
